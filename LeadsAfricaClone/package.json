@@ -1,0 +1,19 @@
+{
+    "name": "leads-platform",
+    "version": "1.0.0",
+    "description": "Modern earnings platform - earn through tasks, referrals, and activities",
+    "private": true,
+    "workspaces": [
+        "frontend",
+        "backend"
+    ],
+    "scripts": {
+        "dev": "concurrently \"npm run dev -w frontend\" \"npm run dev -w backend\"",
+        "build": "npm run build -w frontend && npm run build -w backend",
+        "start": "concurrently \"npm start -w frontend\" \"npm start -w backend\"",
+        "type-check": "npm run type-check -w frontend && npm run type-check -w backend"
+    },
+    "devDependencies": {
+        "concurrently": "^8.2.0"
+    }
+}
